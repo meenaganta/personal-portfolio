@@ -67,7 +67,7 @@ personal-portfolio/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/meenaganta/personal-portfolio.git
    ```
 
 2. Open the project folder in VS Code.
